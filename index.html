@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ashley Borja | Data Journalist</title>
+
+  <!-- Bootstrap 3 (the tabs and layout depend on this version) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css">
+
+  <style>
+    body { padding-top: 50px; } /* room for the fixed tab bar */
+
+    /* Keep the tabs in one row on phones */
+    .navbar-nav { display: flex; margin: 0; }
+    .navbar-nav > li { float: none; }
+    .navbar-nav > li > a { padding-top: 15px; padding-bottom: 15px; line-height: 20px; }
+
+    .jumbotron { text-align: center; }
+    .tab-pane { padding-bottom: 40px; }
+
+    /* Stories: change 18px to make the links bigger or smaller */
+    .clips-list { list-style-type: square; font-size: 18px; margin-bottom: 25px; }
+    .clips-list li { margin-bottom: 12px; }
+
+    /* Viz: every graphic is the same height. Change 500px to resize them all. */
+    .viz-item { margin-bottom: 28px; }
+    .viz-title {
+      font-size: 1.25em;
+      font-weight: bold;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #333;
+    }
+    .viz-item img {
+      display: block;
+      height: 500px;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Tabs: each link opens the section with the matching id -->
+  <nav class="navbar navbar-inverse navbar-fixed-top">
+    <div class="container">
+      <ul class="nav navbar-nav" role="tablist">
+        <li class="active" role="presentation"><a href="#about" role="tab" data-toggle="tab">About</a></li>
+        <li role="presentation"><a href="#stories" role="tab" data-toggle="tab">Stories</a></li>
+        <li role="presentation"><a href="#viz" role="tab" data-toggle="tab">Viz</a></li>
+        <li role="presentation"><a href="Ashley%20Borja_%20Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Name and title (shown on every tab) -->
+  <div class="container">
+    <div class="jumbotron">
+      <h1>Ashley Borja</h1>
+      <h3><em>Data Journalist</em></h3>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="tab-content">
+
+      <!-- About (opens first) -->
+      <div role="tabpanel" class="tab-pane fade in active" id="about">
+        <p class="lead">Hello! I'm Ashley.</p>
+        <p class="lead">Most recently, I was the politics data reporter at the Tampa Bay Times. Before that, I worked as a data intern at The City Reporter and as an intern at City &amp; State NY.</p>
+        <p class="lead">At the Tampa Bay Times, I covered Florida's agencies and politicians, reported extensively on immigration enforcement, followed the money in Florida's elections, and developed polling analysis for our readers.</p>
+        <p class="lead">I love covering politics and political happenings. I've covered the New York and Florida scenes, and I stay up to date on legislation in Washington, D.C., and across other states.</p>
+        <p class="lead">I'm a product of the CUNY system. I earned my undergraduate degree at City College and my master's at the Craig Newmark Graduate School of Journalism, where I concentrated in international reporting with a specialization in data.</p>
+        <p class="lead">I'm comfortable working in Python, SQL, HTML, CSS, Athena, and JavaScript. I'm always learning and looking for new ways to make interesting visuals to accompany my data analysis.</p>
+        <p class="lead">You can reach me at <a href="mailto:abborja23@gmail.com">abborja23@gmail.com</a>.</p>
+      </div>
+
+      <!-- Stories: to add one, copy an <li> line and change the link and headline -->
+      <div role="tabpanel" class="tab-pane fade" id="stories">
+
+      <h2 class="h3">Tampa Bay Times</h2>
+      <ul class="clips-list">
+        <li><b><a target="_blank" rel="noopener" href="https://www.tampabay.com/investigations/2025/05/28/judge-blocked-floridas-immigration-law-police-arrested-25-anyway/">A judge blocked Florida’s immigration law. Police arrested 25 anyway</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.tampabay.com/news/florida-politics/2025/08/01/tampa-bay-jails-see-spike-ice-detentions/">Tampa Bay jails see spike in ICE detentions</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.tampabay.com/news/florida/2026/01/14/ice-detention-pregnant-women-nursing-mothers-postpartum-women-florida-/">Immigrant mothers are being detained by ICE, despite federal protections</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.tampabay.com/news/florida-politics/2026/10/02/governor-race-republican-donalds-democrat-jolly-finance/">18 billionaires have funded the Florida governor race. 17 gave to Donalds</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.tampabay.com/news/florida-politics/elections/2026/09/07/aipac-florida-donations-congress-senate/">Pro-Israel group spends more in Florida while its popularity falls</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.tampabay.com/news/florida-politics/elections/2026/08/25/florida-governor-senate-general-election-polls/">Florida polling average: governor and Senate</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.tampabay.com/news/florida-politics/elections/2025/06/30/special-election-democrats-trump-midterms-voters/">Should Democrats be excited about special elections gains? Nope</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.tampabay.com/news/florida-politics/elections/2026/11/16/kathy-castor-congress-district-hispanic-black/">Hispanic, Black voters drive Kathy Castor’s win in red Tampa Bay seat</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.tampabay.com/news/florida-politics/elections/2026/08/20/florida-primary-byron-donalds-white-voters/">Byron Donalds performed worse in white, rural parts of Florida</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.tampabay.com/news/florida-politics/elections/2026/10/31/florida-latino-voters-trump-republican-democrat-cubans-puerto-ricans/">Florida’s Latino electorate up for grabs as voters sour on Trump</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.tampabay.com/news/florida-politics/elections/2026/11/07/florida-election-results-maps-charts/">Florida’s midterm election in maps and charts</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.tampabay.com/news/florida-politics/2026/04/30/florida-redistricting-map-republican-desantis-democrat-race/">Florida’s ‘race neutral’ map would flip 4 seats, making 3 whiter</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.tampabay.com/news/florida-politics/2026/05/18/florida-congressional-map-desantis-redistricting-compact-districts-tampa-hillsborough-citrus-county/">Florida maps make congressional districts less compact. Here’s how much</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.tampabay.com/news/florida-politics/2026/06/24/tampa-bay-congressional-redistricting-republican-led-desantis-pinellas-hillborough-pasco-hernando/">A snapshot of each of Tampa Bay’s new congressional districts</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.tampabay.com/news/florida-politics/2025/04/07/fluoride-dentists-ladapo-water-cavities-rural-clearwater-miami-dade/">At least 900,000 Floridians have already lost access to fluoride in their water</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.tampabay.com/news/florida-politics/2026/02/23/sports-betting-drives-calls-helpline-florida-gambling/">Sports betting drives jump in calls to Florida problem gambling helpline</a></b></li>
+      </ul>
+
+      <h2 class="h3">The City Reporter</h2>
+      <ul class="clips-list">
+        <li><b><a target="_blank" rel="noopener" href="https://www.thecityreporter.nyc/2025/05/20/new-york-crumbling-old-bridges/">Are You Traveling Over Troubled NYC Bridges?</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.thecityreporter.nyc/2024/07/17/housing-high-rise-development-brooklyn-botanic-garden/">Botanic Garden Backers and Developers Face Off, Again, Over Shady Tower</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.thecityreporter.nyc/2024/07/01/nursing-home-inspections-abuses/">Nearly Three in Four NYC Nursing Homes Haven’t Been Inspected Within the Last 15 Months</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.thecityreporter.nyc/2024/06/17/vendors-ticket-enforcement-increase-parks/">Vending Tickets in Parks Climb Steadily as New Arrivals Face Ramped Up Enforcement</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.thecityreporter.nyc/2024/06/10/primary-election-races-contest/">Not Just Congress: 9 Races to Watch in New York’s June Primary</a></b></li>
+      </ul>
+
+      <h2 class="h3">City &amp; State New York</h2>
+      <ul class="clips-list">
+        <li><b><a target="_blank" rel="noopener" href="https://www.cityandstateny.com/politics/2024/02/hochul-declines-criticize-alvin-bragg-after-release-migrants-accused-police-assault/393902/">Hochul declines to criticize Alvin Bragg after release of migrants accused of police assault</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.cityandstateny.com/politics/2024/02/how-somos-found-its-way-dominican-republic/394090/">How Somos found its way to the Dominican Republic</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.cityandstateny.com/policy/2024/02/kathy-hochul-not-done-talking-about-crime/394188/">Kathy Hochul is not done talking about crime</a></b></li>
+        <li><b><a target="_blank" rel="noopener" href="https://www.cityandstateny.com/politics/2024/03/which-new-york-republicans-are-endorsing-trump/394689/">Which New York Republicans are endorsing Trump?</a></b></li>
+      </ul>
+      </div>
+
+      <!-- Viz: each row is a title on the left and a graphic on the right (images are in the images folder) -->
+      <div role="tabpanel" class="tab-pane fade" id="viz">
+        <h2>Data visualization</h2>
+
+      <div class="row viz-item">
+        <div class="col-sm-4">
+          <p class="viz-title">Florida governor: Byron Donalds (R) vs. David Jolly (D)</p>
+        </div>
+        <div class="col-sm-8">
+          <a href="images/governor-polling.png" target="_blank" rel="noopener"><img src="images/governor-polling.png" alt="Line chart of polling averages for the Florida governor race, Byron Donalds (R) versus David Jolly (D), through Election Day"></a>
+        </div>
+      </div>
+
+      <div class="row viz-item">
+        <div class="col-sm-4">
+          <p class="viz-title">‘Love Island USA’ season 8 castmates with Florida ties</p>
+        </div>
+        <div class="col-sm-8">
+          <a href="images/love-island-florida.png" target="_blank" rel="noopener"><img src="images/love-island-florida.png" alt="Map of Florida showing the nine Love Island USA season 8 castmates with Florida ties"></a>
+        </div>
+      </div>
+
+      <div class="row viz-item">
+        <div class="col-sm-4">
+          <p class="viz-title">Primary turnout dipped more for Republicans than Democrats in Tampa Bay</p>
+        </div>
+        <div class="col-sm-8">
+          <a href="images/primary-turnout.png" target="_blank" rel="noopener"><img src="images/primary-turnout.png" alt="Line chart of primary turnout for Republicans and Democrats in Tampa Bay, Hillsborough and Pinellas, 2018 to 2026"></a>
+        </div>
+      </div>
+
+      <div class="row viz-item">
+        <div class="col-sm-4">
+          <p class="viz-title">ICE is holding 60% more people in Pinellas County Jail since Trump took office</p>
+        </div>
+        <div class="col-sm-8">
+          <a href="images/ice-pinellas-jail.png" target="_blank" rel="noopener"><img src="images/ice-pinellas-jail.png" alt="Area chart of daily ICE holds in Pinellas County Jail from 2023 to mid-2025, rising sharply after the inauguration"></a>
+        </div>
+      </div>
+
+      <div class="row viz-item">
+        <div class="col-sm-4">
+          <p class="viz-title">Florida saw 60% more fires last year than in 2020</p>
+        </div>
+        <div class="col-sm-8">
+          <a href="images/florida-fires.png" target="_blank" rel="noopener"><img src="images/florida-fires.png" alt="Two line charts of Florida fire incidents and acres burned, 2020 to 2025"></a>
+        </div>
+      </div>
+
+      <div class="row viz-item">
+        <div class="col-sm-4">
+          <p class="viz-title">Byron Donalds’ primary performance (Print Version)</p>
+        </div>
+        <div class="col-sm-8">
+          <a href="images/donalds-primary-map.png" target="_blank" rel="noopener"><img src="images/donalds-primary-map.png" alt="Map of Florida counties colored by Byron Donalds’ margin over Jay Collins in the Republican primary"></a>
+        </div>
+      </div>
+
+      <div class="row viz-item">
+        <div class="col-sm-4">
+          <p class="viz-title">Florida’s most competitive races (Print Version)</p>
+        </div>
+        <div class="col-sm-8">
+          <a href="images/competitive-races.png" target="_blank" rel="noopener"><img src="images/competitive-races.png" alt="Chart comparing how three election forecasters rate Florida’s governor, Senate and congressional races"></a>
+        </div>
+      </div>
+
+      <div class="row viz-item">
+        <div class="col-sm-4">
+          <p class="viz-title">Congressional District 14</p>
+        </div>
+        <div class="col-sm-8">
+          <a href="images/district-14.png" target="_blank" rel="noopener"><img src="images/district-14.png" alt="Card with a map and facts for Congressional District 14"></a>
+        </div>
+      </div>
+
+      <div class="row viz-item">
+        <div class="col-sm-4">
+          <p class="viz-title">Congressional District 15</p>
+        </div>
+        <div class="col-sm-8">
+          <a href="images/district-15.png" target="_blank" rel="noopener"><img src="images/district-15.png" alt="Card with a map and facts for Congressional District 15"></a>
+        </div>
+      </div>
+
+      <div class="row viz-item">
+        <div class="col-sm-4">
+          <p class="viz-title">Congressional District 16</p>
+        </div>
+        <div class="col-sm-8">
+          <a href="images/district-16.png" target="_blank" rel="noopener"><img src="images/district-16.png" alt="Card with a map and facts for Congressional District 16"></a>
+        </div>
+      </div>
+
+      <div class="row viz-item">
+        <div class="col-sm-4">
+          <p class="viz-title">Congressional District 13</p>
+        </div>
+        <div class="col-sm-8">
+          <a href="images/district-13.png" target="_blank" rel="noopener"><img src="images/district-13.png" alt="Card with a map and facts for Congressional District 13"></a>
+        </div>
+      </div>
+
+      <div class="row viz-item">
+        <div class="col-sm-4">
+          <p class="viz-title">Congressional District 12</p>
+        </div>
+        <div class="col-sm-8">
+          <a href="images/district-12.png" target="_blank" rel="noopener"><img src="images/district-12.png" alt="Card with a map and facts for Congressional District 12"></a>
+        </div>
+      </div>
+
+      <div class="row viz-item">
+        <div class="col-sm-4">
+          <p class="viz-title">Most of Florida’s gambling helpline calls are now about online bets</p>
+        </div>
+        <div class="col-sm-8">
+          <a href="images/gambling-helpline.png" target="_blank" rel="noopener"><img src="images/gambling-helpline.png" alt="Line chart of Florida gambling helpline calls, online gambling versus other calls, 2020 to 2025"></a>
+        </div>
+      </div>
+
+      <div class="row viz-item">
+        <div class="col-sm-4">
+          <p class="viz-title">Millions of Floridians vote by mail every general election</p>
+        </div>
+        <div class="col-sm-8">
+          <a href="images/mail-voting.png" target="_blank" rel="noopener"><img src="images/mail-voting.png" alt="Line chart of mail ballots cast in Florida general elections by party, 2014 to 2024"></a>
+        </div>
+      </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
